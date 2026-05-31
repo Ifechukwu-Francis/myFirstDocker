@@ -23,3 +23,6 @@ jobs:
 
       - name: Run tests
         run: echo "All tests passed!"
+
+      - name: Build Docker image
+        run: docker build -t my-node-app .
